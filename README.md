@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[AlwaysTrust in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/AlwaysTrust)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # AlwaysTrust for Sunbird
 
 Remember a site you approve when opening a plain HTTPS page from a message menu. This is a **menu-only** adaptation for stock Windows x64 Sunbird. Regular clicks, Discord warnings, attachment handling and server deletion controls are unchanged.
